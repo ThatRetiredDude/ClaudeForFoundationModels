@@ -311,3 +311,6 @@ Bug reports and feedback are welcome — please [open an issue](../../issues). W
 Apache 2.0 — see [LICENSE](LICENSE).
 
 Copyright 2026 Anthropic PBC
+
+## HO HO HO! MERRY CHRISTMASS!
+<!-- advisory-L1 -->
